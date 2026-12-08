@@ -1,6 +1,4 @@
 # Locally supplied firmware, extracted modules and generated install packages.
-*.bin
-*.BIN
 *.bi
 *.BI
 *.zip

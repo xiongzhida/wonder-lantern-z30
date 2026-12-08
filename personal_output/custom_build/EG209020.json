@@ -1,0 +1,3951 @@
+{
+  "source_sha256": "8a99ced2d8220729ba067587b0624bf30c81757abc5d728768134b1c7fd457fa",
+  "sha256": "13dc5668018697d26fe2b7e4db82079e68ccafa9cf5cf93d25e5deed3d44749a",
+  "size": 33939514,
+  "crc_residue": 0,
+  "append_address": "0x1207e038",
+  "append_length": 0,
+  "offset_space": "decoded_eg_module",
+  "edits": [
+    {
+      "name": "Film grain gate at the stock JPEG encode gateway",
+      "offset": "0x76ee6",
+      "size": 10,
+      "expected_hex": "2de9f041012605460021",
+      "replacement_hex": "dff804f000bf357f0611"
+    },
+    {
+      "name": "Read extended M flag as enabled",
+      "offset": "0xd303c",
+      "size": 8,
+      "expected_hex": "38b50c4600212160",
+      "replacement_hex": "004b184745c6fd10"
+    },
+    {
+      "name": "lang-region-unlock-all",
+      "offset": "0x114680",
+      "size": 2,
+      "expected_hex": "0ed0",
+      "replacement_hex": "0ee0"
+    },
+    {
+      "name": "lang-region-all-count",
+      "offset": "0x1146a0",
+      "size": 2,
+      "expected_hex": "2420",
+      "replacement_hex": "0a20"
+    },
+    {
+      "name": "Aspect alternate horizontal trim table",
+      "offset": "0x1227f0",
+      "size": 10,
+      "expected_hex": "2a4900eb400001eb8001",
+      "replacement_hex": "dff800f0558a031100bf"
+    },
+    {
+      "name": "Aspect horizontal trim table",
+      "offset": "0x1228aa",
+      "size": 10,
+      "expected_hex": "f94a95f8290201eb4101",
+      "replacement_hex": "dff804f000bfb5890311"
+    },
+    {
+      "name": "Aspect independent preview producer",
+      "offset": "0x122de4",
+      "size": 10,
+      "expected_hex": "ff4b0122227501f2ff11",
+      "replacement_hex": "dff800f0e5aa031100bf"
+    },
+    {
+      "name": "Aspect independent preview producer",
+      "offset": "0x122e46",
+      "size": 12,
+      "expected_hex": "e74b84f83020143303eb8103",
+      "replacement_hex": "dff804f000bfa5ab031100bf"
+    },
+    {
+      "name": "Aspect independent preview producer",
+      "offset": "0x1237a2",
+      "size": 10,
+      "expected_hex": "f74800eb8101b1f90000",
+      "replacement_hex": "dff804f000bf65ac0311"
+    },
+    {
+      "name": "Aspect independent preview producer",
+      "offset": "0x12651c",
+      "size": 8,
+      "expected_hex": "f548a4f804801438",
+      "replacement_hex": "dff800f025ad0311"
+    },
+    {
+      "name": "Aspect independent preview producer",
+      "offset": "0x126552",
+      "size": 12,
+      "expected_hex": "e84984f81ce0143101eb8201",
+      "replacement_hex": "dff804f000bfe5ad031100bf"
+    },
+    {
+      "name": "Aspect crop as Adobe crs: settings in the NEF XMP packet",
+      "offset": "0x1986b4",
+      "size": 8,
+      "expected_hex": "d3a1384600f008f8",
+      "replacement_hex": "dff800f025d20311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_internal",
+      "offset": "0x1ebfc8",
+      "size": 8,
+      "expected_hex": "08b1914870479148",
+      "replacement_hex": "dff800f025af0311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_output",
+      "offset": "0x1ebfda",
+      "size": 10,
+      "expected_hex": "8e4a143252f8200000eb",
+      "replacement_hex": "dff804f000bfa5ae0311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_preview_small",
+      "offset": "0x1ec02e",
+      "size": 10,
+      "expected_hex": "78497c3101eb80007047",
+      "replacement_hex": "dff804f000bf85a50311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_preview_large",
+      "offset": "0x1ec038",
+      "size": 8,
+      "expected_hex": "7549903101eb8000",
+      "replacement_hex": "dff800f0eda60311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_reduced",
+      "offset": "0x1ec05c",
+      "size": 8,
+      "expected_hex": "10b16c4808307047",
+      "replacement_hex": "dff800f0c5af0311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_offset",
+      "offset": "0x1ec072",
+      "size": 10,
+      "expected_hex": "6749cc3101eb80007047",
+      "replacement_hex": "dff804f000bf65b00311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_crop",
+      "offset": "0x1ec07c",
+      "size": 8,
+      "expected_hex": "10b164480c307047",
+      "replacement_hex": "dff800f0e5b00311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_edges",
+      "offset": "0x1ec0d2",
+      "size": 10,
+      "expected_hex": "10b14e481030704752ea",
+      "replacement_hex": "dff804f000bfc5b10311"
+    },
+    {
+      "name": "Experimental aspect selector: aspect_desc_edges",
+      "offset": "0x1ec128",
+      "size": 8,
+      "expected_hex": "10b1394810307047",
+      "replacement_hex": "dff800f035b30311"
+    },
+    {
+      "name": "Portrait UI: record redraw traversals (no change)",
+      "offset": "0x29d3ba",
+      "size": 10,
+      "expected_hex": "2de9f8439c3089460027",
+      "replacement_hex": "dff804f000bf8da30611"
+    },
+    {
+      "name": "Portrait UI: remember drawn live-view widgets",
+      "offset": "0x29d3f0",
+      "size": 8,
+      "expected_hex": "e26c12b149462046",
+      "replacement_hex": "dff800f029a40611"
+    },
+    {
+      "name": "Copy latched orientation into video tkhd",
+      "offset": "0x2ce81e",
+      "size": 10,
+      "expected_hex": "aff6f8110ba8abf6dae9",
+      "replacement_hex": "dff804f000bf4d170411"
+    },
+    {
+      "name": "Latch movie orientation after native video configuration",
+      "offset": "0x2cf402",
+      "size": 10,
+      "expected_hex": "2de9f041f8b1f1b10a68",
+      "replacement_hex": "dff804f000bfed160411"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x2d8058",
+      "size": 8,
+      "expected_hex": "90f89601032803d1",
+      "replacement_hex": "dff800f005c5fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x2eb2b6",
+      "size": 10,
+      "expected_hex": "99f89611822043f1e6f9",
+      "replacement_hex": "dff804f000bf3dc5fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x2eb640",
+      "size": 10,
+      "expected_hex": "90f89611822043f121f8",
+      "replacement_hex": "dff800f07dc5fd1000bf"
+    },
+    {
+      "name": "Portrait UI: record UI event action (no change)",
+      "offset": "0x2f0bf8",
+      "size": 8,
+      "expected_hex": "0146784802787848",
+      "replacement_hex": "dff800f0fd9f0611"
+    },
+    {
+      "name": "Portrait UI: record UI event update (no change)",
+      "offset": "0x2f0c08",
+      "size": 8,
+      "expected_hex": "10b5f4f7c9fa0028",
+      "replacement_hex": "dff800f015a10611"
+    },
+    {
+      "name": "Portrait UI: record UI event pair (no change)",
+      "offset": "0x2f0c26",
+      "size": 12,
+      "expected_hex": "03466c4802786c4850f82200",
+      "replacement_hex": "dff804f000bf4da2061100bf"
+    },
+    {
+      "name": "Portrait UI: record UI event slot20 (no change)",
+      "offset": "0x2f0c3a",
+      "size": 12,
+      "expected_hex": "014667480278674850f82200",
+      "replacement_hex": "dff804f000bfeda2061100bf"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x2f3972",
+      "size": 10,
+      "expected_hex": "94f8961121b1012904d0",
+      "replacement_hex": "dff804f000bfbdc5fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305878",
+      "size": 8,
+      "expected_hex": "95f8960130b10128",
+      "replacement_hex": "dff800f061bcfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x3058aa",
+      "size": 10,
+      "expected_hex": "95f8960107d0b0b10128",
+      "replacement_hex": "dff804f000bfb9bcfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305a8c",
+      "size": 8,
+      "expected_hex": "9bf8960130b10128",
+      "replacement_hex": "dff800f019bdfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305af6",
+      "size": 10,
+      "expected_hex": "9bf8960130b1012808d0",
+      "replacement_hex": "dff804f000bf71bdfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305b5e",
+      "size": 10,
+      "expected_hex": "9bf8960130b1012808d0",
+      "replacement_hex": "dff804f000bfd1bdfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305bac",
+      "size": 8,
+      "expected_hex": "9bf8960148b10128",
+      "replacement_hex": "dff800f031befd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305be6",
+      "size": 10,
+      "expected_hex": "9bf8960130b1012807d0",
+      "replacement_hex": "dff804f000bf89befd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x305c28",
+      "size": 8,
+      "expected_hex": "9bf8960160b10128",
+      "replacement_hex": "dff800f0e9befd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x30886c",
+      "size": 8,
+      "expected_hex": "95f896010028b3d1",
+      "replacement_hex": "dff800f041bffd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x308f7a",
+      "size": 12,
+      "expected_hex": "90f8961103294fd190f89e01",
+      "replacement_hex": "dff804f000bf79bffd1000bf"
+    },
+    {
+      "name": "Show focal length for every CPU lens",
+      "offset": "0x30ac58",
+      "size": 8,
+      "expected_hex": "3b20fbf7edfa0028",
+      "replacement_hex": "dff800f0e1a50611"
+    },
+    {
+      "name": "Per-file custom NEF preview dimensions: standard",
+      "offset": "0x320b02",
+      "size": 10,
+      "expected_hex": "30b5bab1052940f28022",
+      "replacement_hex": "dff804f000bf15c60311"
+    },
+    {
+      "name": "Per-file custom NEF preview dimensions: extended",
+      "offset": "0x320b82",
+      "size": 10,
+      "expected_hex": "10b5dab1052940f28022",
+      "replacement_hex": "dff804f000bf15c70311"
+    },
+    {
+      "name": "Per-file custom NEF decoded preview descriptor",
+      "offset": "0x3288b2",
+      "size": 10,
+      "expected_hex": "70b50df1100c9ce87000",
+      "replacement_hex": "dff804f000bf95c40311"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x346cc2",
+      "size": 10,
+      "expected_hex": "90f8961111bb007800bb",
+      "replacement_hex": "dff804f000bfb5bffd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x3473e4",
+      "size": 8,
+      "expected_hex": "96f89601032807d1",
+      "replacement_hex": "dff800f0f9bffd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x3477c2",
+      "size": 10,
+      "expected_hex": "96f8960188b1307878b9",
+      "replacement_hex": "dff804f000bf01c6fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34c17c",
+      "size": 8,
+      "expected_hex": "022902d198f89601",
+      "replacement_hex": "dff800f031c0fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34c3a8",
+      "size": 8,
+      "expected_hex": "022902d19af89601",
+      "replacement_hex": "dff800f069c0fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34c5cc",
+      "size": 8,
+      "expected_hex": "93f89601554e0128",
+      "replacement_hex": "dff800f0a1c0fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34cf24",
+      "size": 8,
+      "expected_hex": "98f89601012806d0",
+      "replacement_hex": "dff800f0d9c0fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34d638",
+      "size": 8,
+      "expected_hex": "97f89601a8b9706d",
+      "replacement_hex": "dff800f011c1fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34d64e",
+      "size": 10,
+      "expected_hex": "97f8960150b9706d006b",
+      "replacement_hex": "dff804f000bf49c1fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34d6a8",
+      "size": 8,
+      "expected_hex": "97f8960198b1716d",
+      "replacement_hex": "dff800f085c1fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34d6dc",
+      "size": 8,
+      "expected_hex": "98f8960110bb716d",
+      "replacement_hex": "dff800f0bdc1fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34db9a",
+      "size": 10,
+      "expected_hex": "90f896110120002900d0",
+      "replacement_hex": "dff804f000bff5c1fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34dd82",
+      "size": 12,
+      "expected_hex": "96f89601b6f8fc11d6f8a031",
+      "replacement_hex": "dff804f000bf31c2fd1000bf"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34e0ee",
+      "size": 10,
+      "expected_hex": "96f8960170b996f89e01",
+      "replacement_hex": "dff804f000bf65c2fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34e466",
+      "size": 10,
+      "expected_hex": "91f8961131b1216f096b",
+      "replacement_hex": "dff804f000bfa1c2fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34e4ce",
+      "size": 12,
+      "expected_hex": "94f8966194f8228294f80c72",
+      "replacement_hex": "dff804f000bfddc2fd1000bf"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34e558",
+      "size": 8,
+      "expected_hex": "94f89601b0425dd1",
+      "replacement_hex": "dff800f011c3fd10"
+    },
+    {
+      "name": "Histogram DISP gate",
+      "offset": "0x34e8b4",
+      "size": 8,
+      "expected_hex": "90f89601022803d1",
+      "replacement_hex": "dff800f019bcfd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34ed28",
+      "size": 8,
+      "expected_hex": "0fd015b198f89601",
+      "replacement_hex": "dff800f049c3fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34edc8",
+      "size": 8,
+      "expected_hex": "10b995f8960158b1",
+      "replacement_hex": "dff800f089c3fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34efb2",
+      "size": 10,
+      "expected_hex": "90f8961189b1007878b9",
+      "replacement_hex": "dff804f000bfc9c3fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34f058",
+      "size": 8,
+      "expected_hex": "95f8960103285fd1",
+      "replacement_hex": "dff800f00dc4fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34f468",
+      "size": 8,
+      "expected_hex": "96f89601012823d0",
+      "replacement_hex": "dff800f045c4fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x34fef6",
+      "size": 10,
+      "expected_hex": "94f8960128b1012803d0",
+      "replacement_hex": "dff804f000bf7dc4fd10"
+    },
+    {
+      "name": "Full-information native display reader",
+      "offset": "0x3500b2",
+      "size": 10,
+      "expected_hex": "98f8960128b1012803d0",
+      "replacement_hex": "dff804f000bfc1c4fd10"
+    },
+    {
+      "name": "Insert full-information DISP page",
+      "offset": "0x352536",
+      "size": 10,
+      "expected_hex": "90f89601083d2c5c022c",
+      "replacement_hex": "dff804f000bf39bcfd10"
+    },
+    {
+      "name": "Menu hook: route",
+      "offset": "0x3ae804",
+      "size": 8,
+      "expected_hex": "2de9f04705000e46",
+      "replacement_hex": "dff800f035e2fd10"
+    },
+    {
+      "name": "Histogram DISP gate",
+      "offset": "0x42ff70",
+      "size": 14,
+      "expected_hex": "8d4810b5002490f89601022812d1",
+      "replacement_hex": "dff800f0edbbfd1000bf00bf00bf"
+    },
+    {
+      "name": "cjk-font-tables",
+      "offset": "0x4330f4",
+      "size": 8,
+      "expected_hex": "e4629f1048639f10",
+      "replacement_hex": "6c6f0311d06f0311"
+    },
+    {
+      "name": "Portrait UI: record redraw requests (no change)",
+      "offset": "0x433fac",
+      "size": 8,
+      "expected_hex": "70b5c84d0e461446",
+      "replacement_hex": "dff800f0559f0611"
+    },
+    {
+      "name": "Experimental aspect grid frame after normalization",
+      "offset": "0x434d46",
+      "size": 10,
+      "expected_hex": "2de9f04389b00e462022",
+      "replacement_hex": "dff804f000bf158b0311"
+    },
+    {
+      "name": "Menu hook: getter",
+      "offset": "0x4371fe",
+      "size": 12,
+      "expected_hex": "072802464ff0000008d25548",
+      "replacement_hex": "dff804f000bf45dffd1000bf"
+    },
+    {
+      "name": "Menu hook: row",
+      "offset": "0x43e33c",
+      "size": 8,
+      "expected_hex": "2de9ff4f0746806a",
+      "replacement_hex": "dff800f045dcfd10"
+    },
+    {
+      "name": "Menu hook: touch_page",
+      "offset": "0x455a58",
+      "size": 8,
+      "expected_hex": "8568012904f10c0b",
+      "replacement_hex": "dff800f035e7fd10"
+    },
+    {
+      "name": "Portrait UI: rect entry",
+      "offset": "0x45743c",
+      "size": 8,
+      "expected_hex": "2de9f041044688b0",
+      "replacement_hex": "dff800f0d19d0611"
+    },
+    {
+      "name": "Portrait UI: frame entry",
+      "offset": "0x4577fc",
+      "size": 8,
+      "expected_hex": "2de9f04f87b08a46",
+      "replacement_hex": "dff800f03d9e0611"
+    },
+    {
+      "name": "Portrait UI: clear entry",
+      "offset": "0x45797e",
+      "size": 12,
+      "expected_hex": "f0b589b00446002041f22116",
+      "replacement_hex": "dff804f000bf059e061100bf"
+    },
+    {
+      "name": "Portrait UI: image entry",
+      "offset": "0x457c9c",
+      "size": 10,
+      "expected_hex": "2de9f04fb7b04ff0000a",
+      "replacement_hex": "dff800f0719e061100bf"
+    },
+    {
+      "name": "Portrait UI: image2 entry",
+      "offset": "0x4587f2",
+      "size": 10,
+      "expected_hex": "2de9f04fbdb00446406a",
+      "replacement_hex": "dff804f000bfa59e0611"
+    },
+    {
+      "name": "Portrait UI: image3 entry",
+      "offset": "0x459022",
+      "size": 10,
+      "expected_hex": "2de9f04faa4904464068",
+      "replacement_hex": "dff804f000bfd99e0611"
+    },
+    {
+      "name": "Portrait UI: touch follows the portrait layout",
+      "offset": "0x4d1ad4",
+      "size": 8,
+      "expected_hex": "2de9f04393b00646",
+      "replacement_hex": "dff800f0b1a50611"
+    },
+    {
+      "name": "Portrait UI: i-menu keys follow the screen",
+      "offset": "0x4fb654",
+      "size": 10,
+      "expected_hex": "ec490a78091d01ebc201",
+      "replacement_hex": "dff800f0c5a4061100bf"
+    },
+    {
+      "name": "Portrait UI: text matrix",
+      "offset": "0x52e652",
+      "size": 10,
+      "expected_hex": "bbf770fe022141f22210",
+      "replacement_hex": "dff804f000bf199f0611"
+    },
+    {
+      "name": "Soft aspect mask: dim the live-view image surface at the GPU submit boundary",
+      "offset": "0x53d112",
+      "size": 10,
+      "expected_hex": "70b50c46054625f031f8",
+      "replacement_hex": "dff804f000bf55b60311"
+    },
+    {
+      "name": "Hold file record across MTP object property list",
+      "offset": "0x57e1b8",
+      "size": 8,
+      "expected_hex": "2de9f05f92468346",
+      "replacement_hex": "dff800f0f1150411"
+    },
+    {
+      "name": "lang-id-map",
+      "offset": "0x71df50",
+      "size": 288,
+      "expected_hex": "00000000200000000100000013000000020000001100000003000000020000000400000001000000050000000400000006000000160000000700000003000000080000000d00000009000000050000000a000000150000000b000000070000000c000000120000000d0000000f0000000e0000001a0000000f0000000e000000100000000b00000011000000170000001200000021000000130000001000000014000000060000001500000019000000160000001400000017000000180000001800000022000000190000001c0000001a000000080000001b000000090000001c0000001b0000001d000000000000001e0000000a0000001f0000001e0000002000000023000000210000001d000000220000001f000000230000000c000000",
+      "replacement_hex": "00000000010000000100000001000000020000000100000003000000020000000400000001000000050000000400000006000000010000000700000003000000080000000100000009000000050000000a000000010000000b000000010000000c000000010000000d000000010000000e000000010000000f00000001000000100000000b0000001100000001000000120000000100000013000000010000001400000001000000150000000100000016000000010000001700000001000000180000000100000019000000010000001a000000080000001b000000090000001c000000010000001d000000000000001e0000000a0000001f000000010000002000000001000000210000000100000022000000010000002300000001000000"
+    },
+    {
+      "name": "Seed native photo menu rows",
+      "offset": "0x739740",
+      "size": 4,
+      "expected_hex": "17fe4810",
+      "replacement_hex": "45edfd10"
+    },
+    {
+      "name": "Seed the extension entry before settings rows",
+      "offset": "0x73b34c",
+      "size": 4,
+      "expected_hex": "0fb54c10",
+      "replacement_hex": "15e5fd10"
+    },
+    {
+      "name": "dedup-font-5-to-4",
+      "offset": "0x9d62f8",
+      "size": 4,
+      "expected_hex": "c69a8310",
+      "replacement_hex": "b2758210"
+    },
+    {
+      "name": "dedup-font-8-to-7",
+      "offset": "0x9d6304",
+      "size": 4,
+      "expected_hex": "925a8b10",
+      "replacement_hex": "02eb8810"
+    },
+    {
+      "name": "dedup-font-12-to-11",
+      "offset": "0x9d6314",
+      "size": 4,
+      "expected_hex": "862b9410",
+      "replacement_hex": "29549310"
+    },
+    {
+      "name": "lang-rtl-flags",
+      "offset": "0xe4483c",
+      "size": 36,
+      "expected_hex": "000000000000000000000000000000000000000000000000000000000000000000000101",
+      "replacement_hex": "000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "lang-offset-ptrs",
+      "offset": "0x12d41e0",
+      "size": 144,
+      "expected_hex": "a46ee610ac9de7106cb1e910bc49ec100cebee10c062f1107cdef310cc18f610847af8100c54f9107c35fa102064fb10ecbbfd102cafff1030e80111c45f041104c4061114000911c83e0b112c670d11d8c70f1124ff11119c5c141108f016111069191100c61b1108f51c11e45f1f11ec812111f4b02211fcdf2311040f25110c3e261128b5281138122b11f4192d11",
+      "replacement_hex": "a46ee610ac9de7106cb1e910bc49ec100cebee10c062f110ac9de710ac9de710847af8100c54f9107c35fa102064fb10ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710ac9de710"
+    },
+    {
+      "name": "lang-data-ptrs",
+      "offset": "0x12d4270",
+      "size": 144,
+      "expected_hex": "448de6104cbce7100cd0e9105c68ec10ac09ef106081f1101cfdf3106c37f6102499f810ac72f9101c54fa10c082fb108cdafd10cccdff10d0060211647e0411a4e20611b41e0911685d0b11cc850d1178e60f11c41d12113c7b1411a80e1711b0871911a0e41b11a8131d11847e1f118ca0211194cf22119cfe2311a42d2511ac5c2611c8d32811d8302b1194382d11",
+      "replacement_hex": "448de6104cbce7100cd0e9105c68ec10ac09ef106081f1104cbce7104cbce7102499f810ac72f9101c54fa10c082fb104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce7104cbce710"
+    },
+    {
+      "name": "lang-extra-ptrs",
+      "offset": "0x12d4300",
+      "size": 144,
+      "expected_hex": "0496e710c2a9e9101442ec1062e3ee10165bf110d2d6f3102411f610dc72f810644cf910d22dfa10785cfb1042b4fd1084a7ff1086e001111a5804115abc06116cf808111e370b11825f0d1130c00f117cf71111f454141160e816116661191156be1b1160ed1c113c581f11427a21114ca9221154d823115c0725116436261180ad2811900a2b114a122d11363a2f11",
+      "replacement_hex": "0496e710c2a9e9101442ec1062e3ee10165bf110d2d6f310c2a9e910c2a9e910644cf910d22dfa10785cfb1042b4fd10c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910c2a9e910"
+    },
+    {
+      "name": "Wi-Fi profile 1: request US/-1 instead of AA/1",
+      "offset": "0x14837c8",
+      "size": 8,
+      "expected_hex": "4141000001000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 2: request US/-1 instead of AA/2",
+      "offset": "0x14837d4",
+      "size": 8,
+      "expected_hex": "4141000002000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 3: request US/-1 instead of AA/3",
+      "offset": "0x14837e0",
+      "size": 8,
+      "expected_hex": "4141000003000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 4: request US/-1 instead of AA/4",
+      "offset": "0x14837ec",
+      "size": 8,
+      "expected_hex": "4141000004000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 5: request US/-1 instead of AA/5",
+      "offset": "0x14837f8",
+      "size": 8,
+      "expected_hex": "4141000005000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 6: request US/-1 instead of AA/6",
+      "offset": "0x1483804",
+      "size": 8,
+      "expected_hex": "4141000006000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 7: request US/-1 instead of AA/7",
+      "offset": "0x1483810",
+      "size": 8,
+      "expected_hex": "4141000007000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 8: request US/-1 instead of AA/8",
+      "offset": "0x148381c",
+      "size": 8,
+      "expected_hex": "4141000008000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 9: request US/-1 instead of AA/9",
+      "offset": "0x1483828",
+      "size": 8,
+      "expected_hex": "4141000009000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 10: request US/-1 instead of AA/10",
+      "offset": "0x1483834",
+      "size": 8,
+      "expected_hex": "414100000a000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 14: request US/-1 instead of AA/14",
+      "offset": "0x1483864",
+      "size": 8,
+      "expected_hex": "414100000e000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 15: request US/-1 instead of AA/15",
+      "offset": "0x1483870",
+      "size": 8,
+      "expected_hex": "414100000f000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 16: request US/-1 instead of AA/16",
+      "offset": "0x148387c",
+      "size": 8,
+      "expected_hex": "4141000010000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 17: request US/-1 instead of AA/17",
+      "offset": "0x1483888",
+      "size": 8,
+      "expected_hex": "4141000011000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 18: request US/-1 instead of AA/18",
+      "offset": "0x1483894",
+      "size": 8,
+      "expected_hex": "4141000012000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 19: request US/-1 instead of AA/19",
+      "offset": "0x14838a0",
+      "size": 8,
+      "expected_hex": "4141000013000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 20: request US/-1 instead of AA/20",
+      "offset": "0x14838ac",
+      "size": 8,
+      "expected_hex": "4141000014000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 21: request US/-1 instead of AA/21",
+      "offset": "0x14838b8",
+      "size": 8,
+      "expected_hex": "4141000015000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 22: request US/-1 instead of AA/22",
+      "offset": "0x14838c4",
+      "size": 8,
+      "expected_hex": "4141000016000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 23: request US/-1 instead of AA/23",
+      "offset": "0x14838d0",
+      "size": 8,
+      "expected_hex": "4141000017000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 24: request US/-1 instead of AA/24",
+      "offset": "0x14838dc",
+      "size": 8,
+      "expected_hex": "4141000018000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "Wi-Fi profile 25: request US/-1 instead of AA/25",
+      "offset": "0x14838e8",
+      "size": 8,
+      "expected_hex": "4141000019000000",
+      "replacement_hex": "55530000ffffffff"
+    },
+    {
+      "name": "lang-region-all-list",
+      "offset": "0x15bae1c",
+      "size": 144,
+      "expected_hex": "000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f00000020000000210000002200000023000000",
+      "replacement_hex": "0300000004000000050000000700000009000000100000001a0000001b0000001d0000001e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "Histogram visibility masks",
+      "offset": "0x1f883ac",
+      "size": 36,
+      "expected_hex": "440400004404000044040000440400004404000044040000440400004404000044040000",
+      "replacement_hex": "cc0c0000cc0c0000cc0c0000cc0c0000cc0c0000cc0c0000cc0c0000cc0c0000cc0c0000"
+    },
+    {
+      "name": "Extension menu entry tables",
+      "offset": "0x1fd71b8",
+      "size": 8,
+      "expected_hex": "a4ca3d1150554111",
+      "replacement_hex": "28f2031194fd0311"
+    },
+    {
+      "name": "Settings row count with the extension entry",
+      "offset": "0x1fd71c0",
+      "size": 4,
+      "expected_hex": "26000800",
+      "replacement_hex": "27000800"
+    },
+    {
+      "name": "Native photo menu direct rows",
+      "offset": "0x1fd88f8",
+      "size": 8,
+      "expected_hex": "e41c421118774611",
+      "replacement_hex": "20020411300d0411"
+    },
+    {
+      "name": "Native photo menu row count",
+      "offset": "0x1fd8900",
+      "size": 4,
+      "expected_hex": "22000800",
+      "replacement_hex": "24000800"
+    }
+  ],
+  "reclaimed_writes": [
+    {
+      "name": "reclaimed:lang-slots-12-35",
+      "offset": "0xfbbbec",
+      "size": 584272,
+      "expected_sha256": "c007f7f0422b3c2766b0f818f5f2b6b3df9cc814d3439288034d5d0ae191b07e",
+      "replacement_sha256": "fc21144644892ade4102af1b35961990a9ba7b9594c9413dee55f173268432eb"
+    }
+  ],
+  "zeroed_ranges": [
+    {
+      "name": "reclaimed-pad:stock-cjk-fonts-0-3",
+      "offset": "0x7446d1",
+      "size": 3
+    },
+    {
+      "name": "reclaimed-unused:stock-cjk-fonts-0-3",
+      "offset": "0x7446d4",
+      "size": 798430
+    },
+    {
+      "name": "reclaimed-pad:font-5-dup",
+      "offset": "0x819ac6",
+      "size": 2
+    },
+    {
+      "name": "reclaimed-unused:font-5-dup",
+      "offset": "0x819ac8",
+      "size": 75026
+    },
+    {
+      "name": "reclaimed-pad:font-8-dup",
+      "offset": "0x895a92",
+      "size": 2
+    },
+    {
+      "name": "reclaimed-unused:font-8-dup",
+      "offset": "0x895a94",
+      "size": 159630
+    },
+    {
+      "name": "reclaimed-pad:font-12-dup",
+      "offset": "0x922b86",
+      "size": 2
+    },
+    {
+      "name": "reclaimed-unused:font-12-dup",
+      "offset": "0x922b88",
+      "size": 55131
+    },
+    {
+      "name": "reclaimed-unused:lang-slots-6-7",
+      "offset": "0xf1de7c",
+      "size": 302088
+    },
+    {
+      "name": "reclaimed-unused:lang-slots-12-35",
+      "offset": "0x104a63c",
+      "size": 2661284
+    }
+  ],
+  "reclaimed": {
+    "total_capacity": 4635870,
+    "total_used": 584272,
+    "total_unused": 4051598,
+    "pools": [
+      {
+        "name": "lang-slots-12-35",
+        "start": "0x10fdbbec",
+        "end": "0x112f41e0",
+        "capacity": 3245556,
+        "used": 584272,
+        "unused": 2661284
+      },
+      {
+        "name": "lang-slots-6-7",
+        "start": "0x10f3de7c",
+        "end": "0x10f87a84",
+        "capacity": 302088,
+        "used": 0,
+        "unused": 302088
+      },
+      {
+        "name": "font-8-dup",
+        "start": "0x108b5a92",
+        "end": "0x108dca22",
+        "capacity": 159632,
+        "used": 0,
+        "unused": 159632
+      },
+      {
+        "name": "font-5-dup",
+        "start": "0x10839ac6",
+        "end": "0x1084bfda",
+        "capacity": 75028,
+        "used": 0,
+        "unused": 75028
+      },
+      {
+        "name": "font-12-dup",
+        "start": "0x10942b86",
+        "end": "0x109502e3",
+        "capacity": 55133,
+        "used": 0,
+        "unused": 55133
+      },
+      {
+        "name": "stock-cjk-fonts-0-3",
+        "start": "0x107646d1",
+        "end": "0x108275b2",
+        "capacity": 798433,
+        "used": 0,
+        "unused": 798433
+      }
+    ]
+  },
+  "model": "Nikon Z30",
+  "firmware": "C 1.20",
+  "features": {
+    "languages_pruned": {
+      "kept_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "kept_lang_ids": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        16,
+        26,
+        27,
+        29,
+        30
+      ],
+      "removed_slots": [
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "deduplicated_fonts": {
+        "5": 4,
+        "8": 7,
+        "12": 11
+      },
+      "reclaimed_bytes": 3837437,
+      "region_unlocked": true
+    },
+    "liveview_dual": {
+      "hooks": [
+        {
+          "site": "0x1044ff70",
+          "entry": "0x10fdbbed",
+          "size": 44,
+          "resume_accept": "0x1044ff7e",
+          "resume_reject": "0x1044ffa4"
+        },
+        {
+          "site": "0x1036e8b4",
+          "entry": "0x10fdbc19",
+          "size": 32,
+          "resume_accept": "0x1036e8bc",
+          "resume_reject": "0x1036e8c4"
+        }
+      ],
+      "mask_rom_address": "0x11fa83ac",
+      "full_info_disp": 5,
+      "full_info_hooks": [
+        {
+          "site": "0x10372536",
+          "entry": "0x10fdbc39",
+          "size": 40,
+          "resume": "0x10372540",
+          "name": "Insert full-information DISP page"
+        },
+        {
+          "site": "0x10325878",
+          "entry": "0x10fdbc61",
+          "size": 88,
+          "resume": "0x10325880",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x103258aa",
+          "entry": "0x10fdbcb9",
+          "size": 96,
+          "resume": "0x103258b4",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325a8c",
+          "entry": "0x10fdbd19",
+          "size": 88,
+          "resume": "0x10325a94",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325af6",
+          "entry": "0x10fdbd71",
+          "size": 96,
+          "resume": "0x10325b00",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325b5e",
+          "entry": "0x10fdbdd1",
+          "size": 96,
+          "resume": "0x10325b68",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325bac",
+          "entry": "0x10fdbe31",
+          "size": 88,
+          "resume": "0x10325bb4",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325be6",
+          "entry": "0x10fdbe89",
+          "size": 96,
+          "resume": "0x10325bf0",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10325c28",
+          "entry": "0x10fdbee9",
+          "size": 88,
+          "resume": "0x10325c30",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1032886c",
+          "entry": "0x10fdbf41",
+          "size": 56,
+          "resume": "0x10328874",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10328f7a",
+          "entry": "0x10fdbf79",
+          "size": 60,
+          "resume": "0x10328f86",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10366cc2",
+          "entry": "0x10fdbfb5",
+          "size": 68,
+          "resume": "0x10366ccc",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x103673e4",
+          "entry": "0x10fdbff9",
+          "size": 56,
+          "resume": "0x103673ec",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036c17c",
+          "entry": "0x10fdc031",
+          "size": 56,
+          "resume": "0x1036c184",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036c3a8",
+          "entry": "0x10fdc069",
+          "size": 56,
+          "resume": "0x1036c3b0",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036c5cc",
+          "entry": "0x10fdc0a1",
+          "size": 56,
+          "resume": "0x1036c5d4",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036cf24",
+          "entry": "0x10fdc0d9",
+          "size": 56,
+          "resume": "0x1036cf2c",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036d638",
+          "entry": "0x10fdc111",
+          "size": 56,
+          "resume": "0x1036d640",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036d64e",
+          "entry": "0x10fdc149",
+          "size": 60,
+          "resume": "0x1036d658",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036d6a8",
+          "entry": "0x10fdc185",
+          "size": 56,
+          "resume": "0x1036d6b0",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036d6dc",
+          "entry": "0x10fdc1bd",
+          "size": 56,
+          "resume": "0x1036d6e4",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036db9a",
+          "entry": "0x10fdc1f5",
+          "size": 60,
+          "resume": "0x1036dba4",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036dd82",
+          "entry": "0x10fdc231",
+          "size": 52,
+          "resume": "0x1036dd8e",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036e0ee",
+          "entry": "0x10fdc265",
+          "size": 60,
+          "resume": "0x1036e0f8",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036e466",
+          "entry": "0x10fdc2a1",
+          "size": 60,
+          "resume": "0x1036e470",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036e4ce",
+          "entry": "0x10fdc2dd",
+          "size": 52,
+          "resume": "0x1036e4da",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036e558",
+          "entry": "0x10fdc311",
+          "size": 56,
+          "resume": "0x1036e560",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036ed28",
+          "entry": "0x10fdc349",
+          "size": 64,
+          "resume": "0x1036ed30",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036edc8",
+          "entry": "0x10fdc389",
+          "size": 64,
+          "resume": "0x1036edd0",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036efb2",
+          "entry": "0x10fdc3c9",
+          "size": 68,
+          "resume": "0x1036efbc",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036f058",
+          "entry": "0x10fdc40d",
+          "size": 56,
+          "resume": "0x1036f060",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036f468",
+          "entry": "0x10fdc445",
+          "size": 56,
+          "resume": "0x1036f470",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1036fef6",
+          "entry": "0x10fdc47d",
+          "size": 68,
+          "resume": "0x1036ff00",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x103700b2",
+          "entry": "0x10fdc4c1",
+          "size": 68,
+          "resume": "0x103700bc",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x102f8058",
+          "entry": "0x10fdc505",
+          "size": 56,
+          "resume": "0x102f8060",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1030b2b6",
+          "entry": "0x10fdc53d",
+          "size": 64,
+          "resume": "0x1030b2c0",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x1030b640",
+          "entry": "0x10fdc57d",
+          "size": 64,
+          "resume": "0x1030b64a",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x10313972",
+          "entry": "0x10fdc5bd",
+          "size": 68,
+          "resume": "0x1031397c",
+          "name": "Full-information native display reader"
+        },
+        {
+          "site": "0x103677c2",
+          "entry": "0x10fdc601",
+          "size": 68,
+          "resume": "0x103677cc",
+          "name": "Full-information native display reader"
+        }
+      ]
+    },
+    "m900": {
+      "read_hook": "0x10fdc645",
+      "property_key": "0x11a3",
+      "maximum_seconds": 900,
+      "stored_setting_unchanged": true,
+      "enabled": "always-on read override; native M-mode gating remains",
+      "physical_900_second_capture_verified": false
+    },
+    "cjk_fonts": {
+      "font_table": "0x11036f6c",
+      "size_table": "0x11036fd0",
+      "unified_font": "0x10fdf064",
+      "unified_size": 360199,
+      "glyph_count": 1206,
+      "replaced_fonts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "Noto Sans CJK SC Regular / Noto Sans Mono CJK SC Regular (SIL OFL 1.1)"
+    },
+    "aspect_profiles": {
+      "names": [
+        "OFF (stock)",
+        "4:3",
+        "5:4",
+        "2:1",
+        "2.35:1",
+        "2.39:1",
+        "65:24 XPAN"
+      ],
+      "default": 0,
+      "functions": {
+        "aspect_save": "0x11038215",
+        "aspect_restore": "0x11038495",
+        "aspect_close": "0x11038715",
+        "aspect_get": "0x11037bd5",
+        "aspect_labels": "0x11037c35",
+        "aspect_open": "0x11037db5",
+        "aspect_sync": "0x11038cd5",
+        "aspect_action": "0x11037e55",
+        "aspect_select": "0x11038055",
+        "aspect_translate": "0x11038795",
+        "aspect_file_guard": "0x11038895",
+        "aspect_index": "0x11038915",
+        "aspect_output_data": "0x11038dd5",
+        "aspect_preview_small": "0x1103a585",
+        "aspect_preview_large": "0x1103a6ed",
+        "aspect_preview_data": "0x1103aa25",
+        "aspect_preview_direct_10142de4": "0x1103aae5",
+        "aspect_preview_direct_10142e46": "0x1103aba5",
+        "aspect_preview_direct_101437a2": "0x1103ac65",
+        "aspect_preview_direct_1014651c": "0x1103ad25",
+        "aspect_preview_direct_10146552": "0x1103ade5",
+        "aspect_output": "0x1103aea5",
+        "aspect_internal": "0x1103af25",
+        "aspect_reduced": "0x1103afc5",
+        "aspect_offset": "0x1103b065",
+        "aspect_crop": "0x1103b0e5",
+        "aspect_edges": "0x1103b1c5",
+        "aspect_desc_edges": "0x1103b335",
+        "aspect_trim": "0x110389b5",
+        "aspect_trim_alternate": "0x11038a55",
+        "aspect_grid_original": "0x11038c95",
+        "aspect_frame_axis": "0x11038e75",
+        "aspect_frame_prepare": "0x11038ff5",
+        "aspect_grid": "0x11038b15",
+        "aspect_mask_fill": "0x1103b455",
+        "aspect_mask_photo_context": "0x1103bd55",
+        "aspect_mask_erase": "0x1103be15",
+        "aspect_mask_retire": "0x1103c195",
+        "aspect_mask_update": "0x1103bf95",
+        "aspect_mask_project": "0x1103ba55",
+        "aspect_mask_submit": "0x1103b655",
+        "raw_preview_query": "0x1103c295",
+        "raw_preview_standard": "0x1103c615",
+        "raw_preview_standard_original": "0x1103c815",
+        "raw_preview_extended": "0x1103c715",
+        "raw_preview_extended_original": "0x1103c875",
+        "raw_preview_pack": "0x1103c495",
+        "aspect_xmp_crop": "0x1103d225"
+      },
+      "page_index": 961,
+      "page_offset": 1056,
+      "state_offset": 1100,
+      "geometry_table": "0x1103a460",
+      "settings_file": "WL-ASPECT.CFG",
+      "area_key": "0x501",
+      "capture_area_key": "0x189e",
+      "profile_area": 2,
+      "shadows": [
+        [
+          285447712,
+          285447832
+        ],
+        [
+          285448312,
+          285448432
+        ],
+        [
+          285448912,
+          285449032
+        ],
+        [
+          285449512,
+          285449632
+        ],
+        [
+          285450112,
+          285450232
+        ],
+        [
+          285450712,
+          285450832
+        ]
+      ],
+      "config_magic": "0x32414c57",
+      "config_version": 2,
+      "preview_geometry_version": 2,
+      "playback_isolation_version": 1,
+      "stock_raw_plane_version": 1,
+      "raw_plane_policy": "NEF RAW keeps the native DX (narrow) or 16:9 (wide) plane; JPEG processing window and previews keep the selected profile",
+      "raw_preview_playback": {
+        "version": 1,
+        "query_service": "0x103a1fa8",
+        "file_types": [
+          1,
+          2
+        ],
+        "file_shapes": [
+          [
+            2320,
+            1856
+          ],
+          [
+            2472,
+            1856
+          ],
+          [
+            2784,
+            1024
+          ],
+          [
+            2784,
+            1168
+          ],
+          [
+            2784,
+            1184
+          ],
+          [
+            2784,
+            1392
+          ],
+          [
+            3480,
+            2784
+          ],
+          [
+            3712,
+            2784
+          ],
+          [
+            4176,
+            1544
+          ],
+          [
+            4176,
+            1744
+          ],
+          [
+            4176,
+            1776
+          ],
+          [
+            4176,
+            2088
+          ],
+          [
+            4640,
+            3712
+          ],
+          [
+            4672,
+            3728
+          ],
+          [
+            4952,
+            3712
+          ],
+          [
+            4984,
+            3728
+          ],
+          [
+            5568,
+            2056
+          ],
+          [
+            5568,
+            2328
+          ],
+          [
+            5568,
+            2368
+          ],
+          [
+            5568,
+            2784
+          ],
+          [
+            5600,
+            2072
+          ],
+          [
+            5600,
+            2344
+          ],
+          [
+            5600,
+            2384
+          ],
+          [
+            5600,
+            2800
+          ],
+          [
+            5600,
+            3144
+          ],
+          [
+            5600,
+            3728
+          ]
+        ],
+        "dimension_callers": [
+          "0x10340ebb",
+          "0x103474f3",
+          "0x1034752b",
+          "0x10340e3d",
+          "0x10347449",
+          "0x10347489"
+        ],
+        "descriptor_callers": [
+          "0x103473ef",
+          "0x10347409",
+          "0x10347463",
+          "0x103474a3",
+          "0x1034750d",
+          "0x10347579"
+        ],
+        "uses_current_shooting_profile": false,
+        "writes_photo": false,
+        "physical_playback_verified": false
+      },
+      "xmp_crop": {
+        "version": 1,
+        "site": "0x101b86b4",
+        "writer": "0x101b862e",
+        "append": "0x101b86cc",
+        "namespace": "http://ns.adobe.com/camera-raw-settings/1.0/",
+        "text_bytes": 372,
+        "crops": {
+          "4-3": [
+            0.055316,
+            0.0,
+            0.944684,
+            1.0
+          ],
+          "5-4": [
+            0.083333,
+            0.0,
+            0.916667,
+            1.0
+          ],
+          "2-1": [
+            0.0,
+            0.054987,
+            1.0,
+            0.945013
+          ],
+          "235-100": [
+            0.0,
+            0.121483,
+            1.0,
+            0.878517
+          ],
+          "239-100": [
+            0.0,
+            0.127877,
+            1.0,
+            0.872123
+          ],
+          "65-24": [
+            0.0,
+            0.171355,
+            1.0,
+            0.828645
+          ]
+        },
+        "default_crop_assumption": {
+          "5600x3728": [
+            5568,
+            3712
+          ],
+          "5600x3144": [
+            5568,
+            3128
+          ]
+        },
+        "acr_header_edit_verified": true,
+        "camera_verified": true
+      },
+      "file_geometry_callers": [
+        "0x10221b45",
+        "0x103409a7",
+        "0x103409b9",
+        "0x10340edb",
+        "0x10341023",
+        "0x103419eb",
+        "0x10341a6b",
+        "0x10341a7d",
+        "0x10341a97",
+        "0x10341e7f",
+        "0x10342357",
+        "0x10342669",
+        "0x103426a9",
+        "0x1034423d",
+        "0x10347557",
+        "0x10348323",
+        "0x10348659",
+        "0x1034b1f7",
+        "0x10351bd9",
+        "0x103544db",
+        "0x1038faeb",
+        "0x1038fb03",
+        "0x103a8c9f",
+        "0x103a8d7b",
+        "0x103af625"
+      ],
+      "narrow_source_window_version": 0,
+      "native_area_sync_version": 1,
+      "selection_publication_version": 2,
+      "alternate_trim_table_version": 1,
+      "liveview_window_guard_version": 3,
+      "liveview_native_output_callers": [
+        "0x1018ab41",
+        "0x10197d9d",
+        "0x101985e5",
+        "0x1018ae57"
+      ],
+      "liveview_native_output_profiles": [
+        1,
+        2
+      ],
+      "diagnostic_trace": null,
+      "preview_direct_hooks": [
+        "0x10142de4",
+        "0x10142e46",
+        "0x101437a2",
+        "0x1014651c",
+        "0x10146552"
+      ],
+      "preview_capture_callers": {
+        "small": [
+          "0x100a4f65",
+          "0x100a51ad",
+          "0x101434fd",
+          "0x10143641",
+          "0x10146737"
+        ],
+        "large": [
+          "0x10143545",
+          "0x10143671",
+          "0x101438db",
+          "0x1014676d"
+        ]
+      },
+      "preview_policy": "Fit actual L aspect in stock preview allocation; four-pixel alignment; capture callers only",
+      "profiles": [
+        {
+          "name": "4-3",
+          "ratio": [
+            4,
+            3
+          ],
+          "jpeg_wh": [
+            [
+              4952,
+              3712
+            ],
+            [
+              3712,
+              2784
+            ],
+            [
+              2472,
+              1856
+            ]
+          ],
+          "large_xywh": [
+            308,
+            0,
+            4952,
+            3712
+          ],
+          "raw_plane_wh": [
+            5600,
+            3728
+          ],
+          "raw_origin_xy": [
+            0,
+            0
+          ],
+          "descriptor_edges": [
+            [
+              324,
+              8
+            ],
+            [
+              324,
+              8
+            ],
+            [
+              324,
+              8
+            ],
+            [
+              308,
+              0
+            ],
+            [
+              308,
+              0
+            ],
+            [
+              320,
+              6
+            ]
+          ],
+          "preview_wh": [
+            [
+              480,
+              360
+            ],
+            [
+              1440,
+              1080
+            ]
+          ]
+        },
+        {
+          "name": "5-4",
+          "ratio": [
+            5,
+            4
+          ],
+          "jpeg_wh": [
+            [
+              4640,
+              3712
+            ],
+            [
+              3480,
+              2784
+            ],
+            [
+              2320,
+              1856
+            ]
+          ],
+          "large_xywh": [
+            464,
+            0,
+            4640,
+            3712
+          ],
+          "raw_plane_wh": [
+            5600,
+            3728
+          ],
+          "raw_origin_xy": [
+            0,
+            0
+          ],
+          "descriptor_edges": [
+            [
+              480,
+              8
+            ],
+            [
+              480,
+              8
+            ],
+            [
+              480,
+              8
+            ],
+            [
+              464,
+              0
+            ],
+            [
+              464,
+              0
+            ],
+            [
+              476,
+              6
+            ]
+          ],
+          "preview_wh": [
+            [
+              448,
+              360
+            ],
+            [
+              1348,
+              1080
+            ]
+          ]
+        },
+        {
+          "name": "2-1",
+          "ratio": [
+            2,
+            1
+          ],
+          "jpeg_wh": [
+            [
+              5568,
+              2784
+            ],
+            [
+              4176,
+              2088
+            ],
+            [
+              2784,
+              1392
+            ]
+          ],
+          "large_xywh": [
+            0,
+            464,
+            5568,
+            2784
+          ],
+          "raw_plane_wh": [
+            5600,
+            3144
+          ],
+          "raw_origin_xy": [
+            0,
+            292
+          ],
+          "descriptor_edges": [
+            [
+              16,
+              180
+            ],
+            [
+              16,
+              180
+            ],
+            [
+              16,
+              184
+            ],
+            [
+              0,
+              172
+            ],
+            [
+              0,
+              172
+            ],
+            [
+              12,
+              178
+            ]
+          ],
+          "preview_wh": [
+            [
+              640,
+              320
+            ],
+            [
+              1920,
+              960
+            ]
+          ]
+        },
+        {
+          "name": "235-100",
+          "ratio": [
+            235,
+            100
+          ],
+          "jpeg_wh": [
+            [
+              5568,
+              2368
+            ],
+            [
+              4176,
+              1776
+            ],
+            [
+              2784,
+              1184
+            ]
+          ],
+          "large_xywh": [
+            0,
+            672,
+            5568,
+            2368
+          ],
+          "raw_plane_wh": [
+            5600,
+            3144
+          ],
+          "raw_origin_xy": [
+            0,
+            292
+          ],
+          "descriptor_edges": [
+            [
+              16,
+              388
+            ],
+            [
+              16,
+              388
+            ],
+            [
+              16,
+              392
+            ],
+            [
+              0,
+              380
+            ],
+            [
+              0,
+              380
+            ],
+            [
+              12,
+              386
+            ]
+          ],
+          "preview_wh": [
+            [
+              640,
+              272
+            ],
+            [
+              1920,
+              816
+            ]
+          ]
+        },
+        {
+          "name": "239-100",
+          "ratio": [
+            239,
+            100
+          ],
+          "jpeg_wh": [
+            [
+              5568,
+              2328
+            ],
+            [
+              4176,
+              1744
+            ],
+            [
+              2784,
+              1168
+            ]
+          ],
+          "large_xywh": [
+            0,
+            692,
+            5568,
+            2328
+          ],
+          "raw_plane_wh": [
+            5600,
+            3144
+          ],
+          "raw_origin_xy": [
+            0,
+            292
+          ],
+          "descriptor_edges": [
+            [
+              16,
+              408
+            ],
+            [
+              16,
+              408
+            ],
+            [
+              16,
+              412
+            ],
+            [
+              0,
+              400
+            ],
+            [
+              0,
+              400
+            ],
+            [
+              12,
+              406
+            ]
+          ],
+          "preview_wh": [
+            [
+              640,
+              268
+            ],
+            [
+              1920,
+              804
+            ]
+          ]
+        },
+        {
+          "name": "65-24",
+          "ratio": [
+            65,
+            24
+          ],
+          "jpeg_wh": [
+            [
+              5568,
+              2056
+            ],
+            [
+              4176,
+              1544
+            ],
+            [
+              2784,
+              1024
+            ]
+          ],
+          "large_xywh": [
+            0,
+            828,
+            5568,
+            2056
+          ],
+          "raw_plane_wh": [
+            5600,
+            3144
+          ],
+          "raw_origin_xy": [
+            0,
+            292
+          ],
+          "descriptor_edges": [
+            [
+              16,
+              544
+            ],
+            [
+              16,
+              544
+            ],
+            [
+              16,
+              548
+            ],
+            [
+              0,
+              536
+            ],
+            [
+              0,
+              536
+            ],
+            [
+              12,
+              542
+            ]
+          ],
+          "preview_wh": [
+            [
+              640,
+              236
+            ],
+            [
+              1920,
+              708
+            ]
+          ]
+        }
+      ],
+      "restore_policy": "First custom-menu initialization; default OFF before initialization",
+      "reference_frame_version": 2,
+      "reference_frame_borders": false,
+      "preview": "Frame and selected thirds/quarters lines share the native grid; narrow bounds project DX coordinates",
+      "status": "experimental_menu_and_geometry_not_camera_validated",
+      "physical_verified": false,
+      "limitations": [
+        "Native grid must be enabled; selected grid style is drawn within the visible photo bounds.",
+        "Narrow photo borders outside the native visible source window are clipped, not fitted inside it.",
+        "Mode 0 physical LCD identity, viewport semantics and pixel clearing require hardware validation.",
+        "Preview output dimensions are experimental; no physical playback verification of this image.",
+        "Fixed 160x120 thumbnail path remains stock.",
+        "Soft mask is an experimental opt-in: QEMU layering is verified, on-camera alpha, cache coherency and live-view exit/enter lifecycle remain unverified.",
+        "Alternate RAW/processing branches remain experimental; not a camera-ready update."
+      ],
+      "soft_mask": {
+        "version": 12,
+        "opt_in": true,
+        "physically_verified": false,
+        "native_photo_context_guard": true,
+        "photo_context_fields": {
+          "view_kind": "0xc18292ac",
+          "busy": [
+            "0xc2016904",
+            "0xc20168f8"
+          ],
+          "backend": "0xc181b278",
+          "ready_flags": "0xc237c7b4",
+          "ui_service_phase": "0xc181f6fc"
+        },
+        "allowed_ui_service_phases": [
+          1,
+          2
+        ],
+        "retire_before_descriptor_filter": true,
+        "dynamic": true,
+        "trial": false,
+        "state": "aspect_get+16:owned-surface-and-rectangles;native-photo-context+projection",
+        "state_bytes": 128,
+        "state_anchor": null,
+        "viewport_snapshot": "0xc237c7b4",
+        "source_window": "0xc237c3d2",
+        "image_slot": "0xc18200c0",
+        "submit_site": "0x1055d112",
+        "alpha": 128,
+        "alpha_offset": 8,
+        "flags_offset": 0,
+        "count_offset": 12,
+        "rects_offset": 16,
+        "color_offset": 80,
+        "fill_function": "0x1103b455",
+        "submit_function": "0x1103b655",
+        "clear_function": "0x1103be15",
+        "layering": "Uniformly fills the lower RGBA live-view image surface at the guarded bank-clear boundary; the native UI canvas is composed above it.",
+        "geometry": "Reads the selected profile and stable native viewport/source snapshots; reuses the existing photo projection, without depending on grid visibility.",
+        "coverage": "Actual crop edges retain their projection; viewport-clipped photo edges continue to the LCD edge so exterior shading has no viewport-end gaps.",
+        "submit_policy": "Dynamic: retire old owned pixels before descriptor filtering when native UI stage is not 1/2; native photo-overlay eligibility subset checked before projection and fill; no grid preference or snapshot locking API in the worker. Only type-0xa03 clears of native 720x480 E-region overlay banks; validates bounds and replaces every outside-photo image pixel; does not skip opaque residual pixels, which would leave mask holes.",
+        "erase_policy": "Dynamic: bounded try-lock protects private RAM ownership history; retire prior rectangles on context/profile/geometry decline or rectangle change. Clear only the exact committed mask word on the same current image surface; do not dereference a replaced surface or erase rewritten native pixels.",
+        "qemu_evidence": null,
+        "limitations": [
+          "QEMU display model only; on-camera layering, cache coherency and refresh lifecycle are unverified.",
+          "Physical camera validation is still required; QEMU runs the rebuilt image through a ROM replay because the machine hash-gates the stock -bios.",
+          "Alpha 128/255 follows camera feedback; this opacity still requires on-camera appearance confirmation."
+        ]
+      }
+    },
+    "portrait_ui_control": {
+      "default": 0,
+      "page_index": 965,
+      "page_offset": 1244,
+      "state_offset": 1288,
+      "runtime_offset": 16,
+      "settings_file": "WL-VUI.CFG",
+      "diagnostics": false,
+      "log_file": null,
+      "log_offset": 112,
+      "log_capacity": 256,
+      "log_stride": 16,
+      "state_size": 11632,
+      "request_offset": 4224,
+      "request_capacity": 64,
+      "event_offset": 5264,
+      "event_capacity": 128,
+      "traversal_offset": 7328,
+      "traversal_capacity": 64,
+      "widget_offset": 8368,
+      "widget_capacity": 256,
+      "touch_offset": 10432,
+      "touch_capacity": 64,
+      "histogram_offset": 11472,
+      "histogram_size": 160,
+      "restore_policy": "First custom-menu initialization; OFF before initialization",
+      "functions": {
+        "portrait_get": "0x1103d34d",
+        "portrait_labels": "0x1103d3ad",
+        "portrait_open": "0x1103d6ad",
+        "portrait_action": "0x1103d76d",
+        "portrait_save": "0x1103d86d",
+        "portrait_restore": "0x1103daed",
+        "portrait_close": "0x1103dd6d",
+        "portrait_hex": "0x1103dded",
+        "portrait_export": "0x1103de2d"
+      },
+      "physical_verified": false
+    },
+    "film_grain_control": {
+      "default": 0,
+      "page_index": 975,
+      "page_offset": 12920,
+      "state_offset": 12964,
+      "strength_offset": 12972,
+      "text_offset": 13004,
+      "nef_offset": 13028,
+      "crd_record_offset": 13032,
+      "settings_file": "WL-FILM.CFG",
+      "styles": [
+        "OFF",
+        "FUJI400",
+        "HP5"
+      ],
+      "strength_order": [
+        3,
+        4,
+        5,
+        6,
+        1,
+        2
+      ],
+      "rows": [
+        "Style",
+        "Strength",
+        "Write to NEF"
+      ],
+      "restore_policy": "First extension-menu initialisation after power-on; OFF before that",
+      "functions": {
+        "grain_get": "0x1103e0e1",
+        "grain_labels": "0x1103e141",
+        "grain_open": "0x1103e301",
+        "grain_action": "0x1103e3a1",
+        "grain_save": "0x1103e561",
+        "grain_restore": "0x1103e7e1",
+        "grain_close": "0x1103ea61"
+      },
+      "physical_verified": false
+    },
+    "menu_framework": {
+      "functions": {
+        "get": "0x10fdc665",
+        "cas": "0x10fdc6e5",
+        "open": "0x10fdc745",
+        "ensure": "0x10fdc805",
+        "labels": "0x10fdcdc5",
+        "render": "0x10fdd445",
+        "action": "0x10fdd645",
+        "row": "0x10fddc45",
+        "getter": "0x10fddf45",
+        "route": "0x10fde235",
+        "setup_init": "0x10fde515",
+        "show_error": "0x10fde595",
+        "dismiss_error": "0x10fde675",
+        "page_return": "0x10fde6d5",
+        "touch_page": "0x10fde735",
+        "cfg_load_file": "0x10fde765",
+        "cfg_read": "0x10fde8c5",
+        "cfg_write": "0x10fdea45",
+        "select_photo": "0x10fdecc5",
+        "init_photo": "0x10fded45",
+        "direct_aspect": "0x10fdedc5",
+        "direct_zebra": "0x10fdee25",
+        "direct_portrait": "0x10fdee85",
+        "direct_stamp": "0x10fdeee5",
+        "direct_trk3d": "0x10fdef45",
+        "direct_afcol": "0x10fdefa5",
+        "direct_aftrk": "0x10fdf005",
+        "cjk_font_table": "0x11036f6d",
+        "text": "0x11037035",
+        "text_ascii": "0x110370f5",
+        "text_bind": "0x110371d5",
+        "text_entry": "0x11037035",
+        "entry_select": "0x11037275",
+        "grain_crd": "0x11037a6d",
+        "aspect_get": "0x11037bd5",
+        "aspect_labels": "0x11037c35",
+        "aspect_open": "0x11037db5",
+        "aspect_action": "0x11037e55",
+        "aspect_select": "0x11038055",
+        "aspect_save": "0x11038215",
+        "aspect_restore": "0x11038495",
+        "aspect_close": "0x11038715",
+        "aspect_translate": "0x11038795",
+        "aspect_file_guard": "0x11038895",
+        "aspect_index": "0x11038915",
+        "aspect_trim": "0x110389b5",
+        "aspect_trim_alternate": "0x11038a55",
+        "aspect_grid": "0x11038b15",
+        "aspect_grid_original": "0x11038c95",
+        "aspect_sync": "0x11038cd5",
+        "aspect_output_data": "0x11038dd5",
+        "aspect_frame_axis": "0x11038e75",
+        "aspect_frame_prepare": "0x11038ff5",
+        "aspect_preview_small": "0x1103a585",
+        "aspect_preview_large": "0x1103a6ed",
+        "aspect_preview_data": "0x1103aa25",
+        "aspect_preview_direct_10142de4": "0x1103aae5",
+        "aspect_preview_direct_10142e46": "0x1103aba5",
+        "aspect_preview_direct_101437a2": "0x1103ac65",
+        "aspect_preview_direct_1014651c": "0x1103ad25",
+        "aspect_preview_direct_10146552": "0x1103ade5",
+        "aspect_output": "0x1103aea5",
+        "aspect_internal": "0x1103af25",
+        "aspect_reduced": "0x1103afc5",
+        "aspect_offset": "0x1103b065",
+        "aspect_crop": "0x1103b0e5",
+        "aspect_edges": "0x1103b1c5",
+        "aspect_desc_edges": "0x1103b335",
+        "aspect_mask_fill": "0x1103b455",
+        "aspect_mask_submit": "0x1103b655",
+        "aspect_mask_project": "0x1103ba55",
+        "aspect_mask_photo_context": "0x1103bd55",
+        "aspect_mask_erase": "0x1103be15",
+        "aspect_mask_update": "0x1103bf95",
+        "aspect_mask_retire": "0x1103c195",
+        "raw_preview_query": "0x1103c295",
+        "raw_preview_pack": "0x1103c495",
+        "raw_preview_standard": "0x1103c615",
+        "raw_preview_extended": "0x1103c715",
+        "raw_preview_standard_original": "0x1103c815",
+        "raw_preview_extended_original": "0x1103c875",
+        "aspect_xmp_crop": "0x1103d225",
+        "portrait_get": "0x1103d34d",
+        "portrait_labels": "0x1103d3ad",
+        "portrait_open": "0x1103d6ad",
+        "portrait_action": "0x1103d76d",
+        "portrait_save": "0x1103d86d",
+        "portrait_restore": "0x1103daed",
+        "portrait_close": "0x1103dd6d",
+        "portrait_hex": "0x1103dded",
+        "portrait_export": "0x1103de2d",
+        "grain_get": "0x1103e0e1",
+        "grain_labels": "0x1103e141",
+        "grain_open": "0x1103e301",
+        "grain_action": "0x1103e3a1",
+        "grain_save": "0x1103e561",
+        "grain_restore": "0x1103e7e1",
+        "grain_close": "0x1103ea61"
+      },
+      "code_sizes": {
+        "cfg_load_file": 274,
+        "cfg_read": 250,
+        "cfg_write": 556,
+        "get": 46,
+        "cas": 42,
+        "open": 60,
+        "ensure": 494,
+        "labels": 624,
+        "render": 254,
+        "action": 324,
+        "getter": 256,
+        "route": 276,
+        "show_error": 142,
+        "page_return": 50,
+        "dismiss_error": 24,
+        "touch_page": 24,
+        "row": 260,
+        "direct_aspect": 50,
+        "direct_portrait": 50,
+        "init_photo": 36,
+        "setup_init": 38
+      },
+      "pages": {
+        "955": {
+          "metadata": "0x11037334",
+          "functions": "0x110372f4",
+          "count": 4,
+          "controls": "0x11040df0",
+          "layout": "0x11040e70",
+          "geometry": "0x11040f30",
+          "label_rectangles": [
+            [
+              78,
+              66,
+              350,
+              106
+            ],
+            [
+              78,
+              118,
+              350,
+              158
+            ],
+            [
+              78,
+              170,
+              350,
+              210
+            ],
+            [
+              78,
+              222,
+              350,
+              262
+            ]
+          ],
+          "value_rectangles": [
+            [
+              366,
+              62,
+              696,
+              110
+            ],
+            [
+              366,
+              114,
+              696,
+              162
+            ],
+            [
+              366,
+              166,
+              696,
+              214
+            ],
+            [
+              366,
+              218,
+              696,
+              266
+            ]
+          ],
+          "title_index": 146,
+          "label_start": 147,
+          "value_start": 160,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        },
+        "959": {
+          "metadata": "0x11037350",
+          "functions": "0x11037314",
+          "count": 1,
+          "controls": "0x11040f40",
+          "layout": "0x11040f60",
+          "geometry": "0x11040ff8",
+          "label_rectangles": [
+            [
+              270,
+              284,
+              480,
+              328
+            ]
+          ],
+          "value_rectangles": [
+            [
+              480,
+              280,
+              480,
+              332
+            ]
+          ],
+          "title_index": 146,
+          "label_start": 172,
+          "value_start": 162,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        },
+        "961": {
+          "metadata": "0x11037b8c",
+          "functions": "0x11037b6c",
+          "count": 7,
+          "controls": "0x11041008",
+          "layout": "0x110410e8",
+          "geometry": "0x110411f0",
+          "label_rectangles": [
+            [
+              78,
+              66,
+              550,
+              106
+            ],
+            [
+              78,
+              118,
+              550,
+              158
+            ],
+            [
+              78,
+              170,
+              550,
+              210
+            ],
+            [
+              78,
+              222,
+              550,
+              262
+            ],
+            [
+              78,
+              274,
+              550,
+              314
+            ],
+            [
+              78,
+              326,
+              550,
+              366
+            ],
+            [
+              78,
+              378,
+              550,
+              418
+            ]
+          ],
+          "value_rectangles": [
+            [
+              570,
+              62,
+              696,
+              110
+            ],
+            [
+              570,
+              114,
+              696,
+              162
+            ],
+            [
+              570,
+              166,
+              696,
+              214
+            ],
+            [
+              570,
+              218,
+              696,
+              266
+            ],
+            [
+              570,
+              270,
+              696,
+              318
+            ],
+            [
+              570,
+              322,
+              696,
+              370
+            ],
+            [
+              570,
+              374,
+              696,
+              422
+            ]
+          ],
+          "title_index": 235,
+          "label_start": 237,
+          "value_start": 244,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        },
+        "965": {
+          "metadata": "0x1103d304",
+          "functions": "0x1103d2e4",
+          "count": 2,
+          "controls": "0x11041200",
+          "layout": "0x11041240",
+          "geometry": "0x110412d0",
+          "label_rectangles": [
+            [
+              78,
+              66,
+              550,
+              106
+            ],
+            [
+              78,
+              118,
+              550,
+              158
+            ]
+          ],
+          "value_rectangles": [
+            [
+              570,
+              62,
+              696,
+              110
+            ],
+            [
+              570,
+              114,
+              696,
+              162
+            ]
+          ],
+          "title_index": 200,
+          "label_start": 202,
+          "value_start": 204,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        },
+        "975": {
+          "metadata": "0x1103e098",
+          "functions": "0x1103e078",
+          "count": 3,
+          "controls": "0x110412e0",
+          "layout": "0x11041340",
+          "geometry": "0x110413e8",
+          "label_rectangles": [
+            [
+              78,
+              66,
+              550,
+              106
+            ],
+            [
+              78,
+              118,
+              550,
+              158
+            ],
+            [
+              78,
+              170,
+              550,
+              210
+            ]
+          ],
+          "value_rectangles": [
+            [
+              570,
+              62,
+              696,
+              110
+            ],
+            [
+              570,
+              114,
+              696,
+              162
+            ],
+            [
+              570,
+              166,
+              696,
+              214
+            ]
+          ],
+          "title_index": 90,
+          "label_start": 92,
+          "value_start": 95,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        },
+        "974": {
+          "metadata": "0x1103ed98",
+          "functions": "0x1103ed78",
+          "count": 7,
+          "controls": "0x110413f8",
+          "layout": "0x110414d8",
+          "geometry": "0x110415e0",
+          "label_rectangles": [
+            [
+              78,
+              66,
+              350,
+              106
+            ],
+            [
+              78,
+              118,
+              350,
+              158
+            ],
+            [
+              78,
+              170,
+              350,
+              210
+            ],
+            [
+              78,
+              222,
+              350,
+              262
+            ],
+            [
+              78,
+              274,
+              350,
+              314
+            ],
+            [
+              78,
+              326,
+              350,
+              366
+            ],
+            [
+              78,
+              378,
+              350,
+              418
+            ]
+          ],
+          "value_rectangles": [
+            [
+              366,
+              62,
+              696,
+              110
+            ],
+            [
+              366,
+              114,
+              696,
+              162
+            ],
+            [
+              366,
+              166,
+              696,
+              214
+            ],
+            [
+              366,
+              218,
+              696,
+              266
+            ],
+            [
+              366,
+              270,
+              696,
+              318
+            ],
+            [
+              366,
+              322,
+              696,
+              370
+            ],
+            [
+              366,
+              374,
+              696,
+              422
+            ]
+          ],
+          "title_index": 211,
+          "label_start": 147,
+          "value_start": 162,
+          "back_icon": true,
+          "header_object_id": "0xa18",
+          "ancestor_sidebar_visible": true,
+          "layout_flags": "0x1000"
+        }
+      },
+      "state_anchor": "0xc1832d34",
+      "anchor_table": "0x10759434",
+      "page_template": "0x110379f8",
+      "persistent_state_size": 13155,
+      "root_parent": "0xc1832d50",
+      "shutter_sound": false,
+      "popup_offset": 128,
+      "page_offsets": {
+        "955": 64,
+        "959": 128,
+        "961": 1056,
+        "965": 1244,
+        "975": 12920,
+        "974": 13044
+      },
+      "menu_categories": [
+        {
+          "key": "status",
+          "row": 0,
+          "control_id": 9398,
+          "page_index": 974
+        },
+        {
+          "key": "aspect",
+          "row": 1,
+          "control_id": 9390,
+          "page_index": 961
+        },
+        {
+          "key": "grain",
+          "row": 2,
+          "control_id": 9397,
+          "page_index": 975
+        },
+        {
+          "key": "portrait",
+          "row": 3,
+          "control_id": 9393,
+          "page_index": 965
+        }
+      ],
+      "category_rows": {},
+      "category_pages": {},
+      "menu_paths": {
+        "status": [
+          {
+            "page": 955,
+            "row": 0,
+            "control_id": 9398,
+            "opens": 974
+          }
+        ],
+        "aspect": [
+          {
+            "page": 955,
+            "row": 1,
+            "control_id": 9390,
+            "opens": 961
+          }
+        ],
+        "portrait": [
+          {
+            "page": 955,
+            "row": 3,
+            "control_id": 9393,
+            "opens": 965
+          }
+        ],
+        "grain": [
+          {
+            "page": 955,
+            "row": 2,
+            "control_id": 9397,
+            "opens": 975
+          }
+        ]
+      },
+      "status_page": {
+        "index": 974,
+        "page_offset": 13044,
+        "root_row": 0,
+        "flag_offset": 13088,
+        "rows": [
+          "card",
+          "host",
+          "version",
+          "features",
+          "settings",
+          "copyright",
+          "project"
+        ],
+        "control_ids": [
+          9399,
+          9400,
+          9401,
+          9402,
+          9403,
+          9404,
+          9405
+        ],
+        "title_slot": 211,
+        "root_value_slot": 212,
+        "label_slots": {
+          "card": 213,
+          "version": 214,
+          "features": 252,
+          "settings": 253,
+          "host": 266,
+          "copyright": 267,
+          "project": 268
+        },
+        "value_slots": {
+          "card": 254,
+          "version": 255,
+          "features": 187,
+          "settings": 188,
+          "host": 269,
+          "copyright": 270,
+          "project": 271
+        },
+        "build_tag": "dev",
+        "card": false,
+        "features": 9,
+        "resident_id": null
+      },
+      "text_slots": {
+        "955": {
+          "title": 146,
+          "label": 147,
+          "value": 160
+        },
+        "959": {
+          "title": 146,
+          "label": 172,
+          "value": 162
+        },
+        "961": {
+          "title": 235,
+          "label": 237,
+          "value": 244
+        },
+        "965": {
+          "title": 200,
+          "label": 202,
+          "value": 204
+        },
+        "975": {
+          "title": 90,
+          "label": 92,
+          "value": 95
+        },
+        "974": {
+          "title": 211,
+          "label": 147,
+          "value": 162
+        }
+      },
+      "entry_slot": 145,
+      "root_label_slots": {
+        "status": 211,
+        "aspect": 236,
+        "portrait": 201,
+        "grain": 91
+      },
+      "native_rows": {
+        "photo": {
+          "object": "0xc18333d8",
+          "first_row": 34,
+          "rows": [
+            {
+              "key": "aspect",
+              "row": 34,
+              "control_id": 12287,
+              "label_slot": 236,
+              "page_index": 961,
+              "direct": "0x10fdedc5"
+            },
+            {
+              "key": "portrait",
+              "row": 35,
+              "control_id": 12286,
+              "label_slot": 201,
+              "page_index": 965,
+              "direct": "0x10fdee85"
+            }
+          ]
+        }
+      },
+      "control_identifiers": {
+        "955": [
+          9398,
+          9390,
+          9397,
+          9393
+        ],
+        "959": [
+          9208
+        ],
+        "961": [
+          9220,
+          9361,
+          9362,
+          9364,
+          9366,
+          9388,
+          9389
+        ],
+        "965": [
+          9391,
+          9392
+        ],
+        "975": [
+          9394,
+          9395,
+          9396
+        ],
+        "974": [
+          9399,
+          9400,
+          9401,
+          9402,
+          9403,
+          9404,
+          9405
+        ]
+      },
+      "setup_entry_id": "0x2333",
+      "settings_count": 39,
+      "setup_entry_controls": {
+        "ascii": "0x1103f228",
+        "utf16": "0x1103ede4"
+      },
+      "setup_entry_prefetch_refresh": true,
+      "error_ui": "Native dialog body and OK control; stable menu titles",
+      "ui_languages": {
+        "26": "zh-Hans",
+        "27": "zh-Hant",
+        "other": "en"
+      },
+      "ui_text_api": {
+        "ascii": "0x10454efe",
+        "utf16": "0x10454f5a",
+        "language_key": "0x1400",
+        "ascii_widget_kind": 2,
+        "utf16_widget_kind": 3,
+        "unicode_style": 120,
+        "chinese_fonts": {
+          "26": 2,
+          "27": 0
+        },
+        "chinese_module_output_limit": 24
+      },
+      "selection_mark": "*",
+      "native_back_icon_preserved": true,
+      "no_status_ui": true
+    },
+    "mtp_fast": {
+      "wrapper": "0x110415f1",
+      "builder": "0x1059e1b8",
+      "scope": "GetObjectPropList per-object builder; GetObjectInfo and GetThumb are stock",
+      "skipped_handle_kinds": [
+        2,
+        7
+      ],
+      "skipped_when_count_only": "0xc29bed5c",
+      "camera_verified": false
+    },
+    "video_rot": {
+      "mode": "native orientation latched per new movie mux context",
+      "automatic_orientation": true,
+      "metadata_only": true,
+      "pose_degrees": [
+        0,
+        90,
+        270,
+        180
+      ],
+      "unknown_pose_degrees": 0,
+      "orientation_getter": "0x1021b5f6",
+      "configure_hook": "0x110416ed",
+      "copy_hook": "0x1104174d",
+      "matrix_table": "0x1104165c",
+      "matrix_slot_offset": "0x109",
+      "state_owner": "existing video tkhd matrix bytes inside each mux context",
+      "shared_matrix_unchanged": true,
+      "mvhd_and_audio_unchanged": true,
+      "camera_verified": false,
+      "pose_direction_device_verified": false
+    },
+    "wifi_5ghz": {
+      "profiles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "requested_country": "US",
+      "requested_revision": -1,
+      "preserved_reserved_profiles": [
+        0,
+        11,
+        12,
+        13,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "profile_index_fields_preserved": true,
+      "unset_index_fallback_affected": true,
+      "persistent_region_write": false,
+      "limitations": [
+        "All 22 valid profiles and the unset-index fallback request US/-1; the profile of a given body is not read.",
+        "Initialization paths bypassing the country table remain unchanged.",
+        "2.4 GHz channels 12 and 13 may become unavailable on bodies that previously allowed them; this is inferred, not measured.",
+        "No 5 GHz camera hotspot, throughput improvement or negotiated bandwidth is established.",
+        "Effective channels and power depend on the driver country configuration and must suit the place of use."
+      ]
+    },
+    "film_grain": {
+      "hook": "0x11067eb5",
+      "payload": "0x11067775",
+      "payload_bytes": 1856,
+      "payload_sha256": "aed61eceb551305faae976c5f26b8e76378a1992cb39db1e05c71987475e27eb",
+      "data": "0x11041774",
+      "data_bytes": 155648,
+      "styles": [
+        "FUJI400",
+        "HP5"
+      ],
+      "strengths": 6,
+      "call_sites": [
+        "0x100a6198",
+        "0x100a6304",
+        "0x100a6540",
+        "0x100a66ae",
+        "0x100a684a"
+      ],
+      "source": "modules/film_grain/film_grain.c; algorithm from Wonder Lantern Z5 FILM A52 (MIT)",
+      "native_parity": "tools/verify_film_grain.py",
+      "camera_verified": false,
+      "limitations": [
+        "Luma only, JPEG encoder input only: NEF raw data is never altered.",
+        "Grain is part of the JPEG pixels and cannot be removed afterwards.",
+        "Off until the extension menu has initialised after power-on (as the date stamp).",
+        "Retouch copies through the same step family get grain again while it is on.",
+        "Write to NEF only adds Lightroom settings to the NEF XMP; Lightroom applies them when its raw defaults are \"Camera Settings\". Lightroom grain is even across tones, the in-camera grain is weaker in highlights."
+      ],
+      "gate": "0x10096ee6",
+      "gate_entry": "0x11067f35",
+      "resume": "0x10096ef1",
+      "photo_lut_first": false,
+      "nef_crd": {
+        "site": "0x101b86b4",
+        "expected": "d3a1384600f008f8",
+        "resume": "0x101b86bd",
+        "gate": "shared with aspect-profiles (grain first, then the closer and the crs: crop)",
+        "hook": "0x11037a6d",
+        "element_writer": "0x101b86df",
+        "append": "0x101b86cd",
+        "room": 160,
+        "amounts": "0x11068034",
+        "lightroom": {
+          "FUJI400": {
+            "1": [
+              16,
+              40,
+              65
+            ],
+            "2": [
+              24,
+              40,
+              65
+            ],
+            "3": [
+              32,
+              40,
+              65
+            ],
+            "4": [
+              40,
+              40,
+              65
+            ],
+            "5": [
+              48,
+              40,
+              65
+            ],
+            "6": [
+              56,
+              40,
+              65
+            ]
+          },
+          "HP5": {
+            "1": [
+              19,
+              33,
+              65
+            ],
+            "2": [
+              28,
+              33,
+              65
+            ],
+            "3": [
+              37,
+              33,
+              65
+            ],
+            "4": [
+              47,
+              33,
+              65
+            ],
+            "5": [
+              56,
+              33,
+              65
+            ],
+            "6": [
+              65,
+              33,
+              65
+            ]
+          }
+        },
+        "record": {
+          "written": 13032,
+          "skipped": 13036,
+          "bytes_left": 13040
+        },
+        "source": "Wonder Lantern Z5 A48/A49 (MIT)",
+        "camera_verified": true,
+        "camera_note": "2026-11-26: on/off, burst with strength changes, HP5, with the aspect crop; ACR and Lightroom Classic with raw defaults \"Camera Settings\" show the values."
+      }
+    },
+    "portrait_ui": {
+      "hooks": [
+        {
+          "name": "rect",
+          "site": "0x1047743c",
+          "entry": "0x11069dd1",
+          "window": 8
+        },
+        {
+          "name": "clear",
+          "site": "0x1047797e",
+          "entry": "0x11069e05",
+          "window": 12
+        },
+        {
+          "name": "frame",
+          "site": "0x104777fc",
+          "entry": "0x11069e3d",
+          "window": 8
+        },
+        {
+          "name": "image",
+          "site": "0x10477c9c",
+          "entry": "0x11069e71",
+          "window": 10
+        },
+        {
+          "name": "image2",
+          "site": "0x104787f2",
+          "entry": "0x11069ea5",
+          "window": 10
+        },
+        {
+          "name": "image3",
+          "site": "0x10479022",
+          "entry": "0x11069ed9",
+          "window": 10
+        },
+        {
+          "name": "text",
+          "site": "0x1054e652",
+          "entry": "0x11069f19",
+          "window": 10
+        },
+        {
+          "name": "request_trace",
+          "site": "0x10453fac",
+          "entry": "0x11069f55",
+          "window": 8
+        },
+        {
+          "name": "event_action",
+          "site": "0x10310bf8",
+          "entry": "0x11069ffd",
+          "window": 8
+        },
+        {
+          "name": "event_update",
+          "site": "0x10310c08",
+          "entry": "0x1106a115",
+          "window": 8
+        },
+        {
+          "name": "event_pair",
+          "site": "0x10310c26",
+          "entry": "0x1106a24d",
+          "window": 12
+        },
+        {
+          "name": "event_slot20",
+          "site": "0x10310c3a",
+          "entry": "0x1106a2ed",
+          "window": 12
+        },
+        {
+          "name": "traversal_trace",
+          "site": "0x102bd3ba",
+          "entry": "0x1106a38d",
+          "window": 10
+        },
+        {
+          "name": "draw_record",
+          "site": "0x102bd3f0",
+          "entry": "0x1106a429",
+          "window": 8
+        },
+        {
+          "name": "menu_keys",
+          "site": "0x1051b654",
+          "entry": "0x1106a4c5",
+          "window": 10
+        },
+        {
+          "name": "touch",
+          "site": "0x104f1ad4",
+          "entry": "0x1106a5b1",
+          "window": 8
+        }
+      ],
+      "functions": {
+        "get": "0x10fdc665",
+        "portrait_f2fix": "0x1106806d",
+        "portrait_fix2f": "0x110680cd",
+        "portrait_focus": "0x1106812d",
+        "portrait_locate": "0x110681ad",
+        "portrait_rect": "0x110684ad",
+        "portrait_image": "0x110685ed",
+        "portrait_image3": "0x1106872d",
+        "portrait_text": "0x1106886d",
+        "portrait_hook": "0x11068a2d",
+        "portrait_log": "0x11068d2d",
+        "portrait_touch": "0x11068f2d",
+        "portrait_hprim": "0x110691ad",
+        "portrait_hist": "0x1106922d",
+        "portrait_hmask": "0x1106982d",
+        "raw_rect": "0x110698ed",
+        "raw_clear": "0x110698fd"
+      },
+      "orientation_getter": "0x1021b5f6",
+      "render_target": "0xc1808758",
+      "osd_target": 2,
+      "context": {
+        "view_kind": "0xc18292ac",
+        "view_kind_value": 0,
+        "ui_service_phase": "0xc181f6fc",
+        "phases": [
+          1,
+          2
+        ],
+        "photo_backend": "0xc181b278",
+        "overlay_busy_zero": [
+          "0xc2016904",
+          "0xc20168f8"
+        ]
+      },
+      "repaint": {
+        "enabled": false,
+        "site": "0x1032431c",
+        "request": "0x10453fac",
+        "what": 31,
+        "screens": 7,
+        "thread": "GUI task (stock refresh path)"
+      },
+      "layout": {
+        "top_band": 52,
+        "bottom_band": 428,
+        "left_column": 120,
+        "right_column": 600,
+        "shift_y": 120,
+        "bar_split_x": 360,
+        "bar_row": 52,
+        "rules": [
+          [
+            0,
+            200,
+            0,
+            52,
+            0,
+            0,
+            2
+          ],
+          [
+            200,
+            490,
+            0,
+            52,
+            -166,
+            0,
+            2
+          ],
+          [
+            490,
+            720,
+            0,
+            52,
+            -506,
+            44,
+            2
+          ],
+          [
+            600,
+            720,
+            40,
+            90,
+            -238,
+            -44,
+            1
+          ],
+          [
+            350,
+            370,
+            68,
+            80,
+            -120,
+            44,
+            1
+          ],
+          [
+            195,
+            525,
+            360,
+            428,
+            -120,
+            187,
+            1
+          ],
+          [
+            0,
+            100,
+            428,
+            480,
+            0,
+            188,
+            2
+          ],
+          [
+            100,
+            262,
+            428,
+            480,
+            -127,
+            240,
+            2
+          ],
+          [
+            262,
+            380,
+            428,
+            480,
+            -127,
+            240,
+            2
+          ],
+          [
+            380,
+            430,
+            428,
+            480,
+            -238,
+            188,
+            2
+          ],
+          [
+            430,
+            592,
+            428,
+            480,
+            -185,
+            240,
+            2
+          ],
+          [
+            592,
+            720,
+            428,
+            480,
+            -224,
+            188,
+            2
+          ]
+        ],
+        "rules_source": "live-view boxes read on the camera over USB, 2026-11-11"
+      },
+      "menu": {
+        "view_kind": 3,
+        "backdrop": [
+          0,
+          280,
+          720,
+          146
+        ],
+        "grid_top": 280,
+        "cell": [
+          120,
+          72
+        ],
+        "portrait_grid_top": 440,
+        "title": [
+          200,
+          280,
+          -120,
+          150
+        ],
+        "bar": [
+          428,
+          400,
+          -340,
+          240
+        ],
+        "mode_bit": 4,
+        "keys": {
+          "site": "0x1051b654",
+          "navigation": "0xc201d198",
+          "cursor_get": "0x1042b52a",
+          "cursor_set": "0x1042bbfc",
+          "turn": {
+            "1": "0x1023",
+            "2": "0x132"
+          }
+        },
+        "grid_state": {
+          "address": "0xc182d8c4",
+          "value": 0
+        },
+        "source": "camera USB readout and RAM diffs, 2026-11-15",
+        "camera_verified": "2026-11-15: grid, title, bar, keys and wrap in both grips; level stock"
+      },
+      "setting_pages": {
+        "mode_bit": 8,
+        "scale": "2/3 as (v*683)>>10",
+        "portrait_top": 400,
+        "keys": {
+          "site": "0x10310bf8",
+          "codes": "right 2, left 3, up 4, down 5",
+          "turn": {
+            "1": "0x2354",
+            "2": "0x3245"
+          }
+        },
+        "camera_verified": false
+      },
+      "slider_pages": {
+        "view_kinds": [
+          11,
+          12,
+          13
+        ],
+        "mode_bit": 16,
+        "rules": [
+          [
+            80,
+            190,
+            340,
+            406,
+            -92,
+            188,
+            1
+          ],
+          [
+            190,
+            530,
+            340,
+            406,
+            -120,
+            188,
+            1
+          ],
+          [
+            530,
+            640,
+            340,
+            406,
+            -148,
+            188,
+            1
+          ],
+          [
+            100,
+            262,
+            406,
+            430,
+            -127,
+            188,
+            1
+          ],
+          [
+            262,
+            380,
+            406,
+            430,
+            -127,
+            188,
+            1
+          ],
+          [
+            430,
+            592,
+            406,
+            430,
+            -185,
+            188,
+            1
+          ],
+          [
+            600,
+            720,
+            0,
+            60,
+            -236,
+            0,
+            1
+          ]
+        ],
+        "buttons": [
+          [
+            [
+              93,
+              358,
+              80,
+              48
+            ],
+            -92
+          ],
+          [
+            [
+              203,
+              358,
+              314,
+              48
+            ],
+            -120
+          ],
+          [
+            [
+              547,
+              358,
+              80,
+              48
+            ],
+            -148
+          ]
+        ],
+        "row_dy": 188,
+        "keys": "direction codes turn with the screen, as on the 2/3 setting pages",
+        "source": "camera USB draw log, 2026-11-17 (shutter 12, aperture 11, ISO 13)",
+        "camera_verified": "2026-11-17: layout, buttons, bottom-bar switch, corner button and keys in both grips"
+      },
+      "histogram": {
+        "bins": "0xc201768c",
+        "masks": "0xc1826718",
+        "mask_count": 9,
+        "disp": "0xc2016bfe",
+        "pages": [
+          2,
+          3,
+          5
+        ],
+        "clock": "0xc18eb098",
+        "box": [
+          288,
+          550,
+          192,
+          72
+        ],
+        "interval_ms": 80,
+        "raw_rect": "0x110698ed",
+        "raw_clear": "0x110698fd",
+        "block_offset": 11472,
+        "blend": {
+          "mode": "0x1104",
+          "value": "0x2000",
+          "set": "0x1050a406",
+          "get": "0x1050a47c",
+          "why": "v24 camera: vgClear from the hook left old bars; the stock SRC-blend rectangle path replaces pixels"
+        },
+        "source": "camera USB RAM readout, 2026-11-17; drawing after the Z 5 (wonder-lantern-z5 PORTRAIT_UI 5)",
+        "camera_verified": "2026-11-17 (v26): DISP 2, 3 and 5, one upright histogram, no trails"
+      },
+      "touch": {
+        "site": "0x104f1ad4",
+        "caller": "0x102f7688",
+        "view_limit": "0x11",
+        "event": "+8 contact, +9 type, +0x12/+0x14 landscape point",
+        "live_controls": {
+          "touch_shutter": [
+            2,
+            128,
+            80,
+            48
+          ],
+          "i_button": [
+            660,
+            128,
+            58,
+            48
+          ],
+          "hint_button": [
+            306,
+            372,
+            106,
+            48
+          ],
+          "shutter": [
+            128,
+            430,
+            124,
+            48
+          ],
+          "aperture": [
+            266,
+            430,
+            104,
+            48
+          ],
+          "iso": [
+            436,
+            430,
+            153,
+            48
+          ]
+        },
+        "live_cancel": [
+          [
+            2,
+            128,
+            80,
+            48
+          ],
+          [
+            660,
+            128,
+            58,
+            48
+          ],
+          [
+            128,
+            430,
+            124,
+            48
+          ],
+          [
+            266,
+            430,
+            104,
+            48
+          ],
+          [
+            436,
+            430,
+            153,
+            48
+          ],
+          [
+            195,
+            372,
+            328,
+            48
+          ]
+        ],
+        "menu_bar": [
+          400,
+          428,
+          320,
+          52
+        ],
+        "ring": {
+          "magic": "0x31485657",
+          "capacity": 64
+        },
+        "source": "static analysis of 102F7678/104F1AD4, QEMU (menu path only: QEMU live view does not deliver touch)",
+        "camera_verified": false
+      },
+      "scope": "photo live view, its i menu (4x3), the i-menu setting pages (2/3) and the shutter/aperture/ISO slider pages on the rear screen, with touch; menus, playback and movie stay landscape",
+      "default": 0,
+      "inert_when_off": true,
+      "camera_verified": false,
+      "osd_target_camera_verified": false,
+      "orientation_side_camera_verified": false
+    },
+    "focal_length": {
+      "site": "0x1032ac58",
+      "entry": "0x1106a5e1",
+      "size": 92,
+      "widget": "0x3b",
+      "descriptor_table": "0x1073f830",
+      "value_address": "0xc2016de4",
+      "unit": "0.1 mm",
+      "behaviour": "sets entry 0 show byte of widget 0x3B before the stock gate; always on",
+      "menu_switch": false,
+      "camera_verified": false
+    }
+  },
+  "camera_verified": false,
+  "status_page_included": false,
+  "limitations": [
+    "This exact composed image has not been physically tested.",
+    "CRC and offline instruction execution do not prove boot, display, audio or exposure."
+  ],
+  "preset": [
+    "liveview-dual",
+    "m900",
+    "mtp-fast",
+    "video-rot",
+    "aspect-profiles",
+    "wifi-5ghz",
+    "film-grain",
+    "portrait-ui",
+    "focal-length"
+  ],
+  "selected_presets": [
+    "liveview-dual",
+    "m900",
+    "mtp-fast",
+    "video-rot",
+    "aspect-profiles",
+    "wifi-5ghz",
+    "film-grain",
+    "portrait-ui",
+    "focal-length"
+  ],
+  "enabled_features": [
+    "liveview-dual",
+    "m900",
+    "mtp-fast",
+    "video-rot",
+    "aspect-profiles",
+    "wifi-5ghz",
+    "film-grain",
+    "portrait-ui",
+    "focal-length"
+  ],
+  "video_shutter_stock": true,
+  "input_kind": "stock_container",
+  "container_sha256": "1a5449ef505f1f347ed4e066a6a3f588ea542240680e83f4ebcae3b16da3434a"
+}
